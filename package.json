@@ -1,0 +1,11 @@
+{
+  "name": "spendly",
+  "version": "1.0.0",
+  "description": "Zero-dependency expense tracker dashboard with canvas charts",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
